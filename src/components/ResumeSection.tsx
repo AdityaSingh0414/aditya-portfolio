@@ -28,9 +28,9 @@ const ResumeSection = () => (
             <FileText size={32} />
           </div>
           <div className="flex-1">
-            <h3 className="text-xl font-semibold text-foreground mb-1">Amit Bhardwaj</h3>
+            <h3 className="text-xl font-semibold text-foreground mb-1">Aditya Singh</h3>
             <p className="text-muted-foreground text-sm">
-              B.Tech Computer Science &amp; Engineering · CGPA: 8.04 · Lovely Professional University
+              B.Tech Computer Science &amp; Engineering · CGPA: 7.40 · Lovely Professional University
             </p>
           </div>
         </div>
@@ -38,10 +38,10 @@ const ResumeSection = () => (
         {/* Highlights */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
           {[
-            { label: "Programming", value: "Java, Python, HTML5, CSS3" },
-            { label: "Data Analytics", value: "Power BI, Pandas, NumPy, Scikit-learn" },
-            { label: "DSA Problems", value: "300+ on LeetCode" },
-            { label: "Certificates", value: "8+ from Coursera, NPTEL, Infosys" },
+            { label: "Programming", value: "Java, Python, SQL" },
+            { label: "Data Analysis", value: "Pandas, NumPy, Scikit-learn, Power BI" },
+            { label: "DSA Problems", value: "250+ on LeetCode & GFG" },
+            { label: "Certificates", value: "5+ from NPTEL, Infosys, be10X" },
           ].map((item) => (
             <div key={item.label} className="rounded-xl border border-border bg-background p-4">
               <p className="text-xs font-medium text-accent mb-1">{item.label}</p>
@@ -53,14 +53,14 @@ const ResumeSection = () => (
         {/* Actions */}
         <div className="flex flex-wrap gap-4">
           <a
-            href="/Amit_Bhardwaj_Resume.pdf"
+            href="/Aditya_Singh_Resume.pdf"
             download
             className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-accent-foreground shadow-sm transition-transform hover:scale-[1.02]"
           >
             <Download size={16} /> Download Resume
           </a>
           <a
-            href="/Amit_Bhardwaj_Resume.pdf"
+            href="/Aditya_Singh_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"

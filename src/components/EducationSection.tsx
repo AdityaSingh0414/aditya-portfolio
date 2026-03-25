@@ -25,8 +25,8 @@ const EducationSection = () => (
         </div>
         <div>
           <h3 className="font-display text-lg font-bold text-foreground">Lovely Professional University</h3>
-          <p className="text-sm text-muted-foreground">B.Tech – Computer Science & Engineering · CGPA: 8.04</p>
-          <p className="text-xs text-muted-foreground mt-1">Since Aug 2023 · Jalandhar, Punjab</p>
+          <p className="text-sm text-muted-foreground">B.Tech – Computer Science & Engineering · CGPA: 7.40</p>
+          <p className="text-xs text-muted-foreground mt-1">Aug 2023 – Present · Phagwara, Punjab</p>
         </div>
       </motion.div>
       <motion.div
@@ -40,9 +40,9 @@ const EducationSection = () => (
           <GraduationCap size={18} className="text-foreground" />
         </div>
         <div>
-          <h3 className="font-display text-lg font-bold text-foreground">Shanti Niketan Public School</h3>
-          <p className="text-sm text-muted-foreground">Intermediate · 82.4%</p>
-          <p className="text-xs text-muted-foreground mt-1">2021 – 2022 · Agra, U.P.</p>
+          <h3 className="font-display text-lg font-bold text-foreground">Little Flower House School</h3>
+          <p className="text-sm text-muted-foreground">Matriculation · 70%</p>
+          <p className="text-xs text-muted-foreground mt-1">Apr 2022 – Mar 2023 · Varanasi, Uttar Pradesh</p>
         </div>
       </motion.div>
       <motion.div
@@ -56,9 +56,9 @@ const EducationSection = () => (
           <GraduationCap size={18} className="text-foreground" />
         </div>
         <div>
-          <h3 className="font-display text-lg font-bold text-foreground">Shanti Niketan Public School</h3>
-          <p className="text-sm text-muted-foreground">High School (10th) · 88.4%</p>
-          <p className="text-xs text-muted-foreground mt-1">2019 – 2020 · Agra, U.P.</p>
+          <h3 className="font-display text-lg font-bold text-foreground">RS Convent Sainik School</h3>
+          <p className="text-sm text-muted-foreground">Intermediate · 88%</p>
+          <p className="text-xs text-muted-foreground mt-1">Apr 2020 – Mar 2021 · Varanasi, Uttar Pradesh</p>
         </div>
       </motion.div>
     </div>

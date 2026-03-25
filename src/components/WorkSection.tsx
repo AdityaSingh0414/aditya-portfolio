@@ -6,37 +6,40 @@ import churnImg from "@/assets/project-churn.jpg";
 
 const projects = [
   {
-    title: "Air Quality Data Analysis",
-    period: "Sep 2025 – Nov 2025",
+    title: "Loan Approval Prediction System",
+    period: "Feb 2026 – Mar 2026",
     bullets: [
-      "Explored Indian air quality datasets to identify pollution trends, seasonal variations, and patterns across cities.",
-      "Created interactive dashboards in Power BI using DAX measures, slicers, and filters for dynamic exploration.",
+      "Created a web-based application using Flask, ensuring an intuitive and visually appealing interface.",
+      "Built and trained ML models to predict loan approval with ~90% accuracy.",
+      "Performed data preprocessing using scikit-learn to handle missing values and scale features."
     ],
-    techStack: "Power BI · Power Query · DAX",
+    techStack: "Python · HTML · CSS · JS · ML",
     image: airQualityImg,
-    github: "https://github.com/Amitbhardwaj001",
+    github: "https://github.com/AdityaSingh0414",
   },
   {
-    title: "Predictive Analytics",
-    period: "May 2025 – Aug 2025",
+    title: "Heart Diseases Application",
+    period: "Aug 2025 – Sep 2025",
     bullets: [
-      "Developed ML models using retail datasets to predict outcomes and identify meaningful patterns.",
-      "Applied regression and classification algorithms; evaluated with accuracy, precision, recall, and RMSE.",
+      "Performed comprehensive analysis of the heart disease dataset using Python-based data science tools.",
+      "Applied visualization techniques using Matplotlib and Seaborn for clearer interpretation.",
+      "Delivered predictive insights that improved diagnostic understanding and decision-support accuracy."
     ],
-    techStack: "Python · Pandas · Scikit-learn · Matplotlib",
+    techStack: "Python · NumPy · Pandas · Matplotlib · Seaborn · ML",
     image: predictiveImg,
-    github: "https://github.com/Amitbhardwaj001",
+    github: "https://github.com/AdityaSingh0414",
   },
   {
-    title: "Customer Churn Prediction",
-    period: "Dec 2024 – Jan 2025",
+    title: "Quiz Application",
+    period: "Apr 2025 – May 2025",
     bullets: [
-      "Analyzed customer churn dataset to identify patterns and factors affecting retention.",
-      "Tracked experiments, logged parameters and metrics, and managed model versions using MLflow.",
+      "Developed an interactive Quiz Application using Java (Swing/FX), integrating frontend and backend logic.",
+      "Engineered dynamic modules with automated scoring, resulting in a 45% increase in user engagement.",
+      "Delivered a scalable interface, achieving a 40% faster quiz completion rate."
     ],
-    techStack: "Python · Scikit-learn · MLflow · Pandas",
+    techStack: "Java · OOP · Java Swing · MySQL",
     image: churnImg,
-    github: "https://github.com/Amitbhardwaj001",
+    github: "https://github.com/AdityaSingh0414",
   },
 ];
 

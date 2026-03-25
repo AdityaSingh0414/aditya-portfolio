@@ -17,13 +17,13 @@ const ContactSection = () => (
       </p>
       <div className="flex flex-wrap gap-4">
         <a
-          href="mailto:bamit1441@gmail.com"
+          href="mailto:adityasingh140404@gmail.com"
           className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-transform hover:scale-[1.02]"
         >
           <Mail size={14} /> Email Me
         </a>
         <a
-          href="https://www.linkedin.com/in/amitbhardwaj001/"
+          href="https://linkedin.com/in/aditya-singh-606294292"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-medium text-foreground transition-transform hover:scale-[1.02]"
@@ -31,7 +31,7 @@ const ContactSection = () => (
           <Linkedin size={14} /> LinkedIn
         </a>
         <a
-          href="https://github.com/Amitbhardwaj001/"
+          href="https://github.com/AdityaSingh0414"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-medium text-foreground transition-transform hover:scale-[1.02]"

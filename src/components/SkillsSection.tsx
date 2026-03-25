@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 
 const skillGroups = [
-  { label: "Languages", items: ["Java", "Python", "HTML5", "CSS3"] },
-  { label: "Tools & Platforms", items: ["Git", "GitHub", "Cursor", "VS Code", "IntelliJ IDEA"] },
-  { label: "Data Analytics", items: ["Jupyter", "Power BI", "NumPy", "Pandas", "Seaborn", "Scikit-learn"] },
-  { label: "Soft Skills", items: ["Leadership", "Resilience", "Quick Learner", "Problem Solving"] },
+  { label: "Languages", items: ["Java", "Python", "SQL"] },
+  { label: "Frameworks & Analytics", items: ["NumPy", "Pandas", "Matplotlib", "Seaborn", "Scikit-Learn", "Flask", "Stream lit", "TensorFlow (Basics)"] },
+  { label: "Tools & Platforms", items: ["Jupyter Notebook", "GoogleColab", "Power BI", "MySQL", "Git & GitHub", "VS Code", "Anaconda"] },
+  { label: "Soft Skills & Core", items: ["Ownership Mindset", "Communication", "Structured Thinking", "Problem Solving", "OOPs"] },
 ];
 
 const SkillsSection = () => (
